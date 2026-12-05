@@ -1,0 +1,1115 @@
+=== Mon Nov 23 15:50:32 UTC 2026 pipeline start | repo=/home/ubuntu/buspulse tables=/home/ubuntu/buspulse/tables since=2026-11-14 env=/home/ubuntu/.config/buspulse/openstack.env ===
+--- bronze ---
+Running 8 dates (2026-11-15 through 2026-11-22) with at most 1 in parallel (standalone Bronze). Logs/audit: /tables/bronze-layer/_audit/range-runs
+[2026-11-15] Building bronze tables for 2026-11-15  (buspulse-raw -> /tables/bronze-layer/2026-11-15)
+[2026-11-15] vehicle_positions: 2880 files (4 processes x 3 download threads)
+[2026-11-15]     100/2880 files (2.9 files/s), 4,810 rows
+[2026-11-15]     200/2880 files (3.9 files/s), 8,878 rows
+[2026-11-15]     300/2880 files (4.2 files/s), 12,935 rows
+[2026-11-15]     400/2880 files (4.5 files/s), 15,832 rows
+[2026-11-15]     500/2880 files (4.3 files/s), 17,347 rows
+[2026-11-15]     600/2880 files (4.5 files/s), 18,497 rows
+[2026-11-15]     700/2880 files (4.5 files/s), 19,845 rows
+[2026-11-15]     800/2880 files (4.3 files/s), 21,611 rows
+[2026-11-15]     900/2880 files (4.5 files/s), 24,620 rows
+[2026-11-15]     1000/2880 files (4.3 files/s), 28,823 rows
+[2026-11-15]     1100/2880 files (4.5 files/s), 34,896 rows
+[2026-11-15]     1200/2880 files (4.4 files/s), 43,231 rows
+[2026-11-15]     1300/2880 files (4.5 files/s), 52,585 rows
+[2026-11-15]     1400/2880 files (4.5 files/s), 62,254 rows
+[2026-11-15]     1500/2880 files (4.5 files/s), 71,981 rows
+[2026-11-15]     1600/2880 files (4.6 files/s), 82,192 rows
+[2026-11-15]     1700/2880 files (4.5 files/s), 92,537 rows
+[2026-11-15]     1800/2880 files (4.5 files/s), 102,833 rows
+[2026-11-15]     1900/2880 files (4.5 files/s), 113,578 rows
+[2026-11-15]     2000/2880 files (4.3 files/s), 124,289 rows
+[2026-11-15]     2100/2880 files (4.5 files/s), 135,079 rows
+[2026-11-15]     2200/2880 files (4.5 files/s), 145,860 rows
+[2026-11-15]     2300/2880 files (4.5 files/s), 156,298 rows
+[2026-11-15]     2400/2880 files (4.5 files/s), 166,490 rows
+[2026-11-15]     2500/2880 files (4.6 files/s), 176,463 rows
+[2026-11-15]     2600/2880 files (4.6 files/s), 185,883 rows
+[2026-11-15]     2700/2880 files (4.4 files/s), 194,516 rows
+[2026-11-15]     2800/2880 files (4.5 files/s), 203,116 rows
+[2026-11-15]     206,962 rows from 2880 files (0 failed), 3.9 MB
+[2026-11-15]     saved -> /tables/bronze-layer/2026-11-15/vehicle_positions.parquet
+[2026-11-15]     audit -> /tables/bronze-layer/_audit/2026-11-15/vehicle_positions_files.csv
+[2026-11-15] service_alerts: 29 files (4 processes x 3 download threads)
+[2026-11-15]     175 rows from 29 files (0 failed), 0.0 MB
+[2026-11-15]     saved -> /tables/bronze-layer/2026-11-15/service_alerts.parquet
+[2026-11-15]     audit -> /tables/bronze-layer/_audit/2026-11-15/service_alerts_files.csv
+[2026-11-15] estimated_timetable: 1440 files (4 processes x 3 download threads)
+[2026-11-15]     100/1440 files (1.7 files/s), 353,516 rows
+[2026-11-15]     200/1440 files (3.0 files/s), 597,366 rows
+[2026-11-15]     300/1440 files (3.4 files/s), 692,510 rows
+[2026-11-15]     400/1440 files (3.7 files/s), 829,377 rows
+[2026-11-15]     500/1440 files (3.3 files/s), 1,055,974 rows
+[2026-11-15]     600/1440 files (3.8 files/s), 1,515,141 rows
+[2026-11-15]     700/1440 files (3.3 files/s), 2,104,986 rows
+[2026-11-15]     800/1440 files (3.5 files/s), 2,700,812 rows
+[2026-11-15]     900/1440 files (3.6 files/s), 3,311,489 rows
+[2026-11-15]     1000/1440 files (3.6 files/s), 3,944,231 rows
+[2026-11-15]     1100/1440 files (3.4 files/s), 4,562,561 rows
+[2026-11-15]     1200/1440 files (3.4 files/s), 5,169,320 rows
+[2026-11-15]     1300/1440 files (3.5 files/s), 5,758,543 rows
+[2026-11-15]     1400/1440 files (3.5 files/s), 6,206,130 rows
+[2026-11-15]     6,294,914 rows from 1440 files (0 failed), 60.9 MB
+[2026-11-15]     saved -> /tables/bronze-layer/2026-11-15/stop_visits.parquet
+[2026-11-15]     audit -> /tables/bronze-layer/_audit/2026-11-15/estimated_timetable_files.csv
+[2026-11-15] static_timetable: 1 files
+[2026-11-15]     saved -> /tables/bronze-layer/2026-11-15/gtfs_agency.parquet
+[2026-11-15]   gtfs_agency: 3 rows
+[2026-11-15]     saved -> /tables/bronze-layer/2026-11-15/gtfs_feed_info.parquet
+[2026-11-15]   gtfs_feed_info: 1 rows
+[2026-11-15]     saved -> /tables/bronze-layer/2026-11-15/gtfs_calendar_dates.parquet
+[2026-11-15]   gtfs_calendar_dates: 2,415 rows
+[2026-11-15]     saved -> /tables/bronze-layer/2026-11-15/gtfs_calendar.parquet
+[2026-11-15]   gtfs_calendar: 217 rows
+[2026-11-15]     saved -> /tables/bronze-layer/2026-11-15/gtfs_routes.parquet
+[2026-11-15]   gtfs_routes: 318 rows
+[2026-11-15]     saved -> /tables/bronze-layer/2026-11-15/gtfs_transfers.parquet
+[2026-11-15]   gtfs_transfers: 3,085 rows
+[2026-11-15]     saved -> /tables/bronze-layer/2026-11-15/gtfs_stops.parquet
+[2026-11-15]   gtfs_stops: 7,679 rows
+[2026-11-15]     saved -> /tables/bronze-layer/2026-11-15/gtfs_trips.parquet
+[2026-11-15]   gtfs_trips: 12,603 rows
+[2026-11-15]     saved -> /tables/bronze-layer/2026-11-15/gtfs_stop_times.parquet
+[2026-11-15]   gtfs_stop_times: 362,959 rows
+[2026-11-15]     saved -> /tables/bronze-layer/2026-11-15/gtfs_shapes.parquet
+[2026-11-15]   gtfs_shapes: 608,250 rows
+[2026-11-15]     997,530 rows from 10 files (0 failed), zip 11.5 MB
+[2026-11-15]     audit -> /tables/bronze-layer/_audit/2026-11-15/static_timetable_files.csv
+[2026-11-15] Done in 1125s. Failed files/tables: 0
+=== 2026-11-15 finished: exit=0, failed files=0, log=/tables/bronze-layer/_audit/range-runs/2026-11-15.log
+[2026-11-16] Building bronze tables for 2026-11-16  (buspulse-raw -> /tables/bronze-layer/2026-11-16)
+[2026-11-16] vehicle_positions: 2880 files (4 processes x 3 download threads)
+[2026-11-16]     100/2880 files (3.5 files/s), 2,035 rows
+[2026-11-16]     200/2880 files (2.7 files/s), 3,340 rows
+[2026-11-16]     300/2880 files (4.0 files/s), 4,544 rows
+[2026-11-16]     400/2880 files (4.2 files/s), 5,648 rows
+[2026-11-16]     500/2880 files (3.6 files/s), 7,038 rows
+[2026-11-16]     600/2880 files (3.6 files/s), 11,738 rows
+[2026-11-16]     700/2880 files (3.9 files/s), 30,806 rows
+[2026-11-16]     800/2880 files (4.1 files/s), 64,803 rows
+[2026-11-16]     900/2880 files (4.2 files/s), 104,524 rows
+[2026-11-16]     1000/2880 files (4.2 files/s), 132,458 rows
+[2026-11-16]     1100/2880 files (4.2 files/s), 155,327 rows
+[2026-11-16]     1200/2880 files (3.9 files/s), 177,119 rows
+[2026-11-16]     1300/2880 files (3.2 files/s), 199,232 rows
+[2026-11-16]     1400/2880 files (3.4 files/s), 221,802 rows
+[2026-11-16]     1500/2880 files (3.3 files/s), 246,523 rows
+[2026-11-16]     1600/2880 files (3.5 files/s), 275,747 rows
+[2026-11-16]     1700/2880 files (3.5 files/s), 314,602 rows
+[2026-11-16]     1800/2880 files (3.4 files/s), 350,913 rows
+[2026-11-16]     1900/2880 files (3.5 files/s), 383,135 rows
+[2026-11-16]     2000/2880 files (3.6 files/s), 408,366 rows
+[2026-11-16]     2100/2880 files (3.6 files/s), 428,800 rows
+[2026-11-16]     2200/2880 files (3.6 files/s), 446,715 rows
+[2026-11-16]     2300/2880 files (3.6 files/s), 464,178 rows
+[2026-11-16]     2400/2880 files (3.6 files/s), 479,001 rows
+[2026-11-16]     2500/2880 files (3.7 files/s), 491,973 rows
+[2026-11-16]     2600/2880 files (3.7 files/s), 504,120 rows
+[2026-11-16]     2700/2880 files (3.7 files/s), 515,196 rows
+[2026-11-16]     2800/2880 files (3.7 files/s), 525,385 rows
+[2026-11-16]     530,268 rows from 2880 files (0 failed), 9.8 MB
+[2026-11-16]     saved -> /tables/bronze-layer/2026-11-16/vehicle_positions.parquet
+[2026-11-16]     audit -> /tables/bronze-layer/_audit/2026-11-16/vehicle_positions_files.csv
+[2026-11-16] service_alerts: 99 files (4 processes x 3 download threads)
+[2026-11-16]     1,208 rows from 99 files (0 failed), 0.0 MB
+[2026-11-16]     saved -> /tables/bronze-layer/2026-11-16/service_alerts.parquet
+[2026-11-16]     audit -> /tables/bronze-layer/_audit/2026-11-16/service_alerts_files.csv
+[2026-11-16] estimated_timetable: 1440 files (4 processes x 3 download threads)
+[2026-11-16]     100/1440 files (3.7 files/s), 119,374 rows
+[2026-11-16]     200/1440 files (2.7 files/s), 228,848 rows
+[2026-11-16]     300/1440 files (3.4 files/s), 528,020 rows
+[2026-11-16]     400/1440 files (3.0 files/s), 2,396,090 rows
+[2026-11-16]     500/1440 files (2.8 files/s), 4,353,480 rows
+[2026-11-16]     600/1440 files (2.7 files/s), 5,900,425 rows
+[2026-11-16]     700/1440 files (2.6 files/s), 7,450,487 rows
+[2026-11-16]     800/1440 files (2.6 files/s), 9,314,551 rows
+[2026-11-16]     900/1440 files (2.5 files/s), 11,614,109 rows
+[2026-11-16]     1000/1440 files (2.6 files/s), 13,452,475 rows
+[2026-11-16]     1100/1440 files (2.6 files/s), 14,689,524 rows
+[2026-11-16]     1200/1440 files (2.7 files/s), 15,603,161 rows
+[2026-11-16]     1300/1440 files (2.6 files/s), 16,370,677 rows
+[2026-11-16]     1400/1440 files (2.8 files/s), 16,959,392 rows
+[2026-11-16]     17,069,818 rows from 1440 files (0 failed), 190.6 MB
+[2026-11-16]     saved -> /tables/bronze-layer/2026-11-16/stop_visits.parquet
+[2026-11-16]     audit -> /tables/bronze-layer/_audit/2026-11-16/estimated_timetable_files.csv
+[2026-11-16] static_timetable: 1 files
+[2026-11-16]     saved -> /tables/bronze-layer/2026-11-16/gtfs_agency.parquet
+[2026-11-16]     saved -> /tables/bronze-layer/2026-11-16/gtfs_calendar.parquet
+[2026-11-16]   gtfs_calendar: 217 rows
+[2026-11-16]   gtfs_agency: 3 rows
+[2026-11-16]     saved -> /tables/bronze-layer/2026-11-16/gtfs_feed_info.parquet
+[2026-11-16]   gtfs_feed_info: 1 rows
+[2026-11-16]     saved -> /tables/bronze-layer/2026-11-16/gtfs_calendar_dates.parquet
+[2026-11-16]   gtfs_calendar_dates: 2,415 rows
+[2026-11-16]     saved -> /tables/bronze-layer/2026-11-16/gtfs_routes.parquet
+[2026-11-16]   gtfs_routes: 318 rows
+[2026-11-16]     saved -> /tables/bronze-layer/2026-11-16/gtfs_transfers.parquet
+[2026-11-16]   gtfs_transfers: 3,085 rows
+[2026-11-16]     saved -> /tables/bronze-layer/2026-11-16/gtfs_stops.parquet
+[2026-11-16]   gtfs_stops: 7,679 rows
+[2026-11-16]     saved -> /tables/bronze-layer/2026-11-16/gtfs_trips.parquet
+[2026-11-16]   gtfs_trips: 12,603 rows
+[2026-11-16]     saved -> /tables/bronze-layer/2026-11-16/gtfs_stop_times.parquet
+[2026-11-16]   gtfs_stop_times: 362,959 rows
+[2026-11-16]     saved -> /tables/bronze-layer/2026-11-16/gtfs_shapes.parquet
+[2026-11-16]   gtfs_shapes: 608,250 rows
+[2026-11-16]     997,530 rows from 10 files (0 failed), zip 11.5 MB
+[2026-11-16]     audit -> /tables/bronze-layer/_audit/2026-11-16/static_timetable_files.csv
+[2026-11-16] Done in 1352s. Failed files/tables: 0
+=== 2026-11-16 finished: exit=0, failed files=0, log=/tables/bronze-layer/_audit/range-runs/2026-11-16.log
+[2026-11-17] Building bronze tables for 2026-11-17  (buspulse-raw -> /tables/bronze-layer/2026-11-17)
+[2026-11-17] vehicle_positions: 2880 files (4 processes x 3 download threads)
+[2026-11-17]     100/2880 files (3.5 files/s), 2,555 rows
+[2026-11-17]     200/2880 files (2.7 files/s), 4,289 rows
+[2026-11-17]     300/2880 files (3.4 files/s), 5,772 rows
+[2026-11-17]     400/2880 files (3.6 files/s), 7,093 rows
+[2026-11-17]     500/2880 files (3.9 files/s), 8,672 rows
+[2026-11-17]     600/2880 files (3.9 files/s), 13,553 rows
+[2026-11-17]     700/2880 files (4.0 files/s), 32,837 rows
+[2026-11-17]     800/2880 files (3.5 files/s), 65,707 rows
+[2026-11-17]     900/2880 files (3.9 files/s), 104,136 rows
+[2026-11-17]     1000/2880 files (3.7 files/s), 129,740 rows
+[2026-11-17]     1100/2880 files (3.9 files/s), 152,643 rows
+[2026-11-17]     1200/2880 files (3.9 files/s), 174,202 rows
+[2026-11-17]     1300/2880 files (4.1 files/s), 196,585 rows
+[2026-11-17]     1400/2880 files (4.2 files/s), 219,376 rows
+[2026-11-17]     1500/2880 files (4.3 files/s), 242,456 rows
+[2026-11-17]     1600/2880 files (4.3 files/s), 272,049 rows
+[2026-11-17]     1700/2880 files (4.2 files/s), 308,273 rows
+[2026-11-17]     1800/2880 files (4.3 files/s), 340,442 rows
+[2026-11-17]     1900/2880 files (4.3 files/s), 368,870 rows
+[2026-11-17]     2000/2880 files (4.3 files/s), 391,557 rows
+[2026-11-17]     2100/2880 files (4.4 files/s), 410,522 rows
+[2026-11-17]     2200/2880 files (4.4 files/s), 429,429 rows
+[2026-11-17]     2300/2880 files (4.3 files/s), 446,851 rows
+[2026-11-17]     2400/2880 files (4.2 files/s), 461,719 rows
+[2026-11-17]     2500/2880 files (4.4 files/s), 474,521 rows
+[2026-11-17]     2600/2880 files (4.4 files/s), 486,623 rows
+[2026-11-17]     2700/2880 files (4.4 files/s), 497,722 rows
+[2026-11-17]     2800/2880 files (4.4 files/s), 507,556 rows
+[2026-11-17]     512,583 rows from 2880 files (0 failed), 9.7 MB
+[2026-11-17]     saved -> /tables/bronze-layer/2026-11-17/vehicle_positions.parquet
+[2026-11-17]     audit -> /tables/bronze-layer/_audit/2026-11-17/vehicle_positions_files.csv
+[2026-11-17] service_alerts: 115 files (4 processes x 3 download threads)
+[2026-11-17]     100/115 files (2.1 files/s), 1,602 rows
+[2026-11-17]     1,735 rows from 115 files (0 failed), 0.0 MB
+[2026-11-17]     saved -> /tables/bronze-layer/2026-11-17/service_alerts.parquet
+[2026-11-17]     audit -> /tables/bronze-layer/_audit/2026-11-17/service_alerts_files.csv
+[2026-11-17] estimated_timetable: 1440 files (4 processes x 3 download threads)
+[2026-11-17]     100/1440 files (1.9 files/s), 134,028 rows
+[2026-11-17]     200/1440 files (2.8 files/s), 244,936 rows
+[2026-11-17]     300/1440 files (2.9 files/s), 552,510 rows
+[2026-11-17]     400/1440 files (2.6 files/s), 2,423,442 rows
+[2026-11-17]     500/1440 files (2.6 files/s), 4,386,401 rows
+[2026-11-17]     600/1440 files (2.6 files/s), 5,939,155 rows
+[2026-11-17]     700/1440 files (2.6 files/s), 7,475,885 rows
+[2026-11-17]     800/1440 files (2.5 files/s), 9,348,947 rows
+[2026-11-17]     900/1440 files (2.4 files/s), 11,623,872 rows
+[2026-11-17]     1000/1440 files (2.5 files/s), 13,475,452 rows
+[2026-11-17]     1100/1440 files (2.5 files/s), 14,730,966 rows
+[2026-11-17]     1200/1440 files (2.6 files/s), 15,647,757 rows
+[2026-11-17]     1300/1440 files (2.6 files/s), 16,413,920 rows
+[2026-11-17]     1400/1440 files (2.6 files/s), 16,999,084 rows
+[2026-11-17]     17,110,279 rows from 1440 files (0 failed), 192.2 MB
+[2026-11-17]     saved -> /tables/bronze-layer/2026-11-17/stop_visits.parquet
+[2026-11-17]     audit -> /tables/bronze-layer/_audit/2026-11-17/estimated_timetable_files.csv
+[2026-11-17] static_timetable: 1 files
+[2026-11-17]     saved -> /tables/bronze-layer/2026-11-17/gtfs_feed_info.parquet
+[2026-11-17]   gtfs_feed_info: 1 rows
+[2026-11-17]     saved -> /tables/bronze-layer/2026-11-17/gtfs_calendar.parquet
+[2026-11-17]   gtfs_calendar: 217 rows
+[2026-11-17]     saved -> /tables/bronze-layer/2026-11-17/gtfs_agency.parquet    saved -> /tables/bronze-layer/2026-11-17/gtfs_calendar_dates.parquet
+[2026-11-17] 
+[2026-11-17]   gtfs_calendar_dates: 2,412 rows
+[2026-11-17]   gtfs_agency: 3 rows
+[2026-11-17]     saved -> /tables/bronze-layer/2026-11-17/gtfs_routes.parquet
+[2026-11-17]   gtfs_routes: 318 rows
+[2026-11-17]     saved -> /tables/bronze-layer/2026-11-17/gtfs_transfers.parquet
+[2026-11-17]   gtfs_transfers: 3,026 rows
+[2026-11-17]     saved -> /tables/bronze-layer/2026-11-17/gtfs_stops.parquet
+[2026-11-17]   gtfs_stops: 7,678 rows
+[2026-11-17]     saved -> /tables/bronze-layer/2026-11-17/gtfs_trips.parquet
+[2026-11-17]   gtfs_trips: 12,146 rows
+[2026-11-17]     saved -> /tables/bronze-layer/2026-11-17/gtfs_stop_times.parquet
+[2026-11-17]   gtfs_stop_times: 342,852 rows
+[2026-11-17]     saved -> /tables/bronze-layer/2026-11-17/gtfs_shapes.parquet
+[2026-11-17]   gtfs_shapes: 598,352 rows
+[2026-11-17]     967,005 rows from 10 files (0 failed), zip 11.2 MB
+[2026-11-17]     audit -> /tables/bronze-layer/_audit/2026-11-17/static_timetable_files.csv
+[2026-11-17] Done in 1285s. Failed files/tables: 0
+=== 2026-11-17 finished: exit=0, failed files=0, log=/tables/bronze-layer/_audit/range-runs/2026-11-17.log
+[2026-11-18] Building bronze tables for 2026-11-18  (buspulse-raw -> /tables/bronze-layer/2026-11-18)
+[2026-11-18] vehicle_positions: 2880 files (4 processes x 3 download threads)
+[2026-11-18]     100/2880 files (2.7 files/s), 2,636 rows
+[2026-11-18]     200/2880 files (3.3 files/s), 4,203 rows
+[2026-11-18]     300/2880 files (3.1 files/s), 5,480 rows
+[2026-11-18]     400/2880 files (4.0 files/s), 6,581 rows
+[2026-11-18]     500/2880 files (4.1 files/s), 7,996 rows
+[2026-11-18]     600/2880 files (4.3 files/s), 12,744 rows
+[2026-11-18]     700/2880 files (4.3 files/s), 31,701 rows
+[2026-11-18]     800/2880 files (4.1 files/s), 64,537 rows
+[2026-11-18]     900/2880 files (4.2 files/s), 99,183 rows
+[2026-11-18]     1000/2880 files (3.9 files/s), 124,999 rows
+[2026-11-18]     1100/2880 files (4.1 files/s), 145,474 rows
+[2026-11-18]     1200/2880 files (2.9 files/s), 165,492 rows
+[2026-11-18]     1300/2880 files (3.2 files/s), 187,503 rows
+[2026-11-18]     1400/2880 files (3.3 files/s), 211,468 rows
+[2026-11-18]     1500/2880 files (3.2 files/s), 238,421 rows
+[2026-11-18]     1600/2880 files (3.3 files/s), 266,584 rows
+[2026-11-18]     1700/2880 files (3.3 files/s), 302,380 rows
+[2026-11-18]     1800/2880 files (3.4 files/s), 333,357 rows
+[2026-11-18]     1900/2880 files (3.4 files/s), 363,279 rows
+[2026-11-18]     2000/2880 files (3.5 files/s), 390,438 rows
+[2026-11-18]     2100/2880 files (3.4 files/s), 412,990 rows
+[2026-11-18]     2200/2880 files (3.5 files/s), 431,730 rows
+[2026-11-18]     2300/2880 files (3.5 files/s), 449,543 rows
+[2026-11-18]     2400/2880 files (3.6 files/s), 464,443 rows
+[2026-11-18]     2500/2880 files (3.6 files/s), 477,666 rows
+[2026-11-18]     2600/2880 files (3.5 files/s), 489,921 rows
+[2026-11-18]     2700/2880 files (3.6 files/s), 501,215 rows
+[2026-11-18]     2800/2880 files (3.6 files/s), 511,250 rows
+[2026-11-18]     516,249 rows from 2880 files (0 failed), 9.6 MB
+[2026-11-18]     saved -> /tables/bronze-layer/2026-11-18/vehicle_positions.parquet
+[2026-11-18]     audit -> /tables/bronze-layer/_audit/2026-11-18/vehicle_positions_files.csv
+[2026-11-18] service_alerts: 94 files (4 processes x 3 download threads)
+[2026-11-18]     1,162 rows from 94 files (0 failed), 0.0 MB
+[2026-11-18]     saved -> /tables/bronze-layer/2026-11-18/service_alerts.parquet
+[2026-11-18]     audit -> /tables/bronze-layer/_audit/2026-11-18/service_alerts_files.csv
+[2026-11-18] estimated_timetable: 1440 files (4 processes x 3 download threads)
+[2026-11-18]     100/1440 files (4.2 files/s), 133,967 rows
+[2026-11-18]     200/1440 files (4.2 files/s), 244,158 rows
+[2026-11-18]     300/1440 files (4.1 files/s), 544,790 rows
+[2026-11-18]     400/1440 files (3.3 files/s), 2,398,008 rows
+[2026-11-18]     500/1440 files (3.1 files/s), 4,331,199 rows
+[2026-11-18]     600/1440 files (3.0 files/s), 5,867,312 rows
+[2026-11-18]     700/1440 files (2.7 files/s), 7,393,794 rows
+[2026-11-18]     800/1440 files (2.7 files/s), 9,103,564 rows
+[2026-11-18]     900/1440 files (2.6 files/s), 11,372,503 rows
+[2026-11-18]     1000/1440 files (2.7 files/s), 13,207,059 rows
+[2026-11-18]     1100/1440 files (2.7 files/s), 14,462,381 rows
+[2026-11-18]     1200/1440 files (2.6 files/s), 15,378,801 rows
+[2026-11-18]     1300/1440 files (2.6 files/s), 16,146,096 rows
+[2026-11-18]     1400/1440 files (2.7 files/s), 16,742,322 rows
+[2026-11-18]     16,853,562 rows from 1440 files (0 failed), 184.6 MB
+[2026-11-18]     saved -> /tables/bronze-layer/2026-11-18/stop_visits.parquet
+[2026-11-18]     audit -> /tables/bronze-layer/_audit/2026-11-18/estimated_timetable_files.csv
+[2026-11-18] static_timetable: 1 files
+[2026-11-18]     saved -> /tables/bronze-layer/2026-11-18/gtfs_feed_info.parquet
+[2026-11-18]   gtfs_feed_info: 1 rows
+[2026-11-18]     saved -> /tables/bronze-layer/2026-11-18/gtfs_calendar.parquet
+[2026-11-18]   gtfs_calendar: 217 rows
+[2026-11-18]     saved -> /tables/bronze-layer/2026-11-18/gtfs_calendar_dates.parquet
+[2026-11-18]   gtfs_calendar_dates: 2,412 rows
+[2026-11-18]     saved -> /tables/bronze-layer/2026-11-18/gtfs_agency.parquet
+[2026-11-18]   gtfs_agency: 3 rows
+[2026-11-18]     saved -> /tables/bronze-layer/2026-11-18/gtfs_routes.parquet
+[2026-11-18]   gtfs_routes: 318 rows
+[2026-11-18]     saved -> /tables/bronze-layer/2026-11-18/gtfs_transfers.parquet
+[2026-11-18]   gtfs_transfers: 3,026 rows
+[2026-11-18]     saved -> /tables/bronze-layer/2026-11-18/gtfs_stops.parquet
+[2026-11-18]   gtfs_stops: 7,678 rows
+[2026-11-18]     saved -> /tables/bronze-layer/2026-11-18/gtfs_trips.parquet
+[2026-11-18]   gtfs_trips: 12,146 rows
+[2026-11-18]     saved -> /tables/bronze-layer/2026-11-18/gtfs_stop_times.parquet
+[2026-11-18]   gtfs_stop_times: 342,852 rows
+[2026-11-18]     saved -> /tables/bronze-layer/2026-11-18/gtfs_shapes.parquet
+[2026-11-18]   gtfs_shapes: 598,352 rows
+[2026-11-18]     967,005 rows from 10 files (0 failed), zip 11.2 MB
+[2026-11-18]     audit -> /tables/bronze-layer/_audit/2026-11-18/static_timetable_files.csv
+[2026-11-18] Done in 1373s. Failed files/tables: 0
+=== 2026-11-18 finished: exit=0, failed files=0, log=/tables/bronze-layer/_audit/range-runs/2026-11-18.log
+[2026-11-19] Building bronze tables for 2026-11-19  (buspulse-raw -> /tables/bronze-layer/2026-11-19)
+[2026-11-19] vehicle_positions: 2880 files (4 processes x 3 download threads)
+[2026-11-19]     100/2880 files (4.5 files/s), 2,729 rows
+[2026-11-19]     200/2880 files (4.4 files/s), 4,263 rows
+[2026-11-19]     300/2880 files (4.2 files/s), 5,547 rows
+[2026-11-19]     400/2880 files (4.5 files/s), 6,642 rows
+[2026-11-19]     500/2880 files (4.6 files/s), 8,021 rows
+[2026-11-19]     600/2880 files (4.7 files/s), 12,599 rows
+[2026-11-19]     700/2880 files (4.7 files/s), 31,594 rows
+[2026-11-19]     800/2880 files (4.5 files/s), 65,285 rows
+[2026-11-19]     900/2880 files (4.5 files/s), 103,873 rows
+[2026-11-19]     1000/2880 files (4.4 files/s), 131,321 rows
+[2026-11-19]     1100/2880 files (4.3 files/s), 154,077 rows
+[2026-11-19]     1200/2880 files (4.4 files/s), 176,249 rows
+[2026-11-19]     1300/2880 files (4.2 files/s), 199,062 rows
+[2026-11-19]     1400/2880 files (4.5 files/s), 221,501 rows
+[2026-11-19]     1500/2880 files (4.4 files/s), 244,856 rows
+[2026-11-19]     1600/2880 files (4.2 files/s), 266,156 rows
+[2026-11-19]     1700/2880 files (4.4 files/s), 293,546 rows
+[2026-11-19]     1800/2880 files (4.4 files/s), 320,632 rows
+[2026-11-19]     1900/2880 files (4.3 files/s), 348,910 rows
+[2026-11-19]     2000/2880 files (4.3 files/s), 370,723 rows
+[2026-11-19]     2100/2880 files (4.2 files/s), 393,387 rows
+[2026-11-19]     2200/2880 files (4.3 files/s), 410,728 rows
+[2026-11-19]     2300/2880 files (4.4 files/s), 426,190 rows
+[2026-11-19]     2400/2880 files (4.3 files/s), 440,667 rows
+[2026-11-19]     2500/2880 files (4.2 files/s), 453,800 rows
+[2026-11-19]     2600/2880 files (4.2 files/s), 465,839 rows
+[2026-11-19]     2700/2880 files (4.2 files/s), 477,114 rows
+[2026-11-19]     2800/2880 files (4.3 files/s), 487,369 rows
+[2026-11-19]     492,451 rows from 2880 files (0 failed), 9.3 MB
+[2026-11-19]     WARN 1 files parsed fine but contained no rows
+[2026-11-19]     saved -> /tables/bronze-layer/2026-11-19/vehicle_positions.parquet
+[2026-11-19]     audit -> /tables/bronze-layer/_audit/2026-11-19/vehicle_positions_files.csv
+[2026-11-19] service_alerts: 100 files (4 processes x 3 download threads)
+[2026-11-19]     100/100 files (0.7 files/s), 1,351 rows
+[2026-11-19]     1,351 rows from 100 files (0 failed), 0.0 MB
+[2026-11-19]     saved -> /tables/bronze-layer/2026-11-19/service_alerts.parquet
+[2026-11-19]     audit -> /tables/bronze-layer/_audit/2026-11-19/service_alerts_files.csv
+[2026-11-19] estimated_timetable: 1440 files (4 processes x 3 download threads)
+[2026-11-19]     100/1440 files (3.8 files/s), 133,125 rows
+[2026-11-19]     200/1440 files (2.7 files/s), 247,522 rows
+[2026-11-19]     300/1440 files (3.8 files/s), 544,329 rows
+[2026-11-19]     400/1440 files (2.8 files/s), 2,402,919 rows
+[2026-11-19]     500/1440 files (2.8 files/s), 4,340,315 rows
+[2026-11-19]     600/1440 files (2.6 files/s), 5,894,167 rows
+[2026-11-19]     700/1440 files (2.6 files/s), 7,431,381 rows
+[2026-11-19]     800/1440 files (2.6 files/s), 9,295,820 rows
+[2026-11-19]     900/1440 files (2.5 files/s), 11,579,479 rows
+[2026-11-19]     1000/1440 files (2.0 files/s), 13,431,867 rows
+[2026-11-19]     1100/1440 files (2.2 files/s), 14,696,615 rows
+[2026-11-19]     1200/1440 files (2.2 files/s), 15,604,893 rows
+[2026-11-19]     1300/1440 files (2.2 files/s), 16,369,546 rows
+[2026-11-19]     1400/1440 files (2.2 files/s), 16,959,634 rows
+[2026-11-19]     17,072,901 rows from 1440 files (0 failed), 191.0 MB
+[2026-11-19]     saved -> /tables/bronze-layer/2026-11-19/stop_visits.parquet
+[2026-11-19]     audit -> /tables/bronze-layer/_audit/2026-11-19/estimated_timetable_files.csv
+[2026-11-19] static_timetable: 1 files
+[2026-11-19]     saved -> /tables/bronze-layer/2026-11-19/gtfs_agency.parquet
+[2026-11-19]   gtfs_agency: 3 rows
+[2026-11-19]     saved -> /tables/bronze-layer/2026-11-19/gtfs_feed_info.parquet
+[2026-11-19]   gtfs_feed_info: 1 rows
+[2026-11-19]     saved -> /tables/bronze-layer/2026-11-19/gtfs_calendar.parquet
+[2026-11-19]   gtfs_calendar: 196 rows
+[2026-11-19]     saved -> /tables/bronze-layer/2026-11-19/gtfs_calendar_dates.parquet
+[2026-11-19]   gtfs_calendar_dates: 2,226 rows
+[2026-11-19]     saved -> /tables/bronze-layer/2026-11-19/gtfs_routes.parquet
+[2026-11-19]   gtfs_routes: 318 rows
+[2026-11-19]     saved -> /tables/bronze-layer/2026-11-19/gtfs_transfers.parquet
+[2026-11-19]   gtfs_transfers: 3,026 rows
+[2026-11-19]     saved -> /tables/bronze-layer/2026-11-19/gtfs_stops.parquet
+[2026-11-19]   gtfs_stops: 7,679 rows
+[2026-11-19]     saved -> /tables/bronze-layer/2026-11-19/gtfs_trips.parquet
+[2026-11-19]   gtfs_trips: 12,145 rows
+[2026-11-19]     saved -> /tables/bronze-layer/2026-11-19/gtfs_stop_times.parquet
+[2026-11-19]   gtfs_stop_times: 342,845 rows
+[2026-11-19]     saved -> /tables/bronze-layer/2026-11-19/gtfs_shapes.parquet
+[2026-11-19]   gtfs_shapes: 598,371 rows
+[2026-11-19]     966,810 rows from 10 files (0 failed), zip 11.2 MB
+[2026-11-19]     audit -> /tables/bronze-layer/_audit/2026-11-19/static_timetable_files.csv
+[2026-11-19] Done in 1472s. Failed files/tables: 0
+=== 2026-11-19 finished: exit=0, failed files=0, log=/tables/bronze-layer/_audit/range-runs/2026-11-19.log
+[2026-11-20] Building bronze tables for 2026-11-20  (buspulse-raw -> /tables/bronze-layer/2026-11-20)
+[2026-11-20] vehicle_positions: 2880 files (4 processes x 3 download threads)
+[2026-11-20]     100/2880 files (0.7 files/s), 2,677 rows
+[2026-11-20]     200/2880 files (1.4 files/s), 4,323 rows
+[2026-11-20]     300/2880 files (1.8 files/s), 5,696 rows
+[2026-11-20]     400/2880 files (2.2 files/s), 6,895 rows
+[2026-11-20]     500/2880 files (2.3 files/s), 8,368 rows
+[2026-11-20]     600/2880 files (2.6 files/s), 12,935 rows
+[2026-11-20]     700/2880 files (2.8 files/s), 31,803 rows
+[2026-11-20]     800/2880 files (2.9 files/s), 65,402 rows
+[2026-11-20]     900/2880 files (3.1 files/s), 103,431 rows
+[2026-11-20]     1000/2880 files (3.2 files/s), 130,880 rows
+[2026-11-20]     1100/2880 files (3.3 files/s), 153,562 rows
+[2026-11-20]     1200/2880 files (3.4 files/s), 175,415 rows
+[2026-11-20]     1300/2880 files (3.5 files/s), 198,037 rows
+[2026-11-20]     1400/2880 files (3.5 files/s), 220,823 rows
+[2026-11-20]     1500/2880 files (3.6 files/s), 246,642 rows
+[2026-11-20]     1600/2880 files (3.6 files/s), 274,743 rows
+[2026-11-20]     1700/2880 files (3.7 files/s), 308,754 rows
+[2026-11-20]     1800/2880 files (3.7 files/s), 336,532 rows
+[2026-11-20]     1900/2880 files (3.1 files/s), 362,375 rows
+[2026-11-20]     2000/2880 files (3.3 files/s), 383,591 rows
+[2026-11-20]     2100/2880 files (3.3 files/s), 405,370 rows
+[2026-11-20]     2200/2880 files (3.3 files/s), 423,406 rows
+[2026-11-20]     2300/2880 files (3.2 files/s), 439,033 rows
+[2026-11-20]     2400/2880 files (3.3 files/s), 453,363 rows
+[2026-11-20]     2500/2880 files (3.3 files/s), 466,485 rows
+[2026-11-20]     2600/2880 files (3.3 files/s), 478,860 rows
+[2026-11-20]     2700/2880 files (3.4 files/s), 490,291 rows
+[2026-11-20]     2800/2880 files (3.4 files/s), 501,856 rows
+[2026-11-20]     507,549 rows from 2880 files (0 failed), 9.5 MB
+[2026-11-20]     WARN 2 files parsed fine but contained no rows
+[2026-11-20]     saved -> /tables/bronze-layer/2026-11-20/vehicle_positions.parquet
+[2026-11-20]     audit -> /tables/bronze-layer/_audit/2026-11-20/vehicle_positions_files.csv
+[2026-11-20] service_alerts: 97 files (4 processes x 3 download threads)
+[2026-11-20]     1,733 rows from 97 files (0 failed), 0.0 MB
+[2026-11-20]     saved -> /tables/bronze-layer/2026-11-20/service_alerts.parquet
+[2026-11-20]     audit -> /tables/bronze-layer/_audit/2026-11-20/service_alerts_files.csv
+[2026-11-20] estimated_timetable: 1439 files (4 processes x 3 download threads)
+[2026-11-20]     100/1439 files (3.2 files/s), 140,904 rows
+[2026-11-20]     200/1439 files (3.2 files/s), 258,487 rows
+[2026-11-20]     300/1439 files (1.8 files/s), 558,634 rows
+[2026-11-20]     400/1439 files (2.3 files/s), 2,404,730 rows
+[2026-11-20]     500/1439 files (2.5 files/s), 4,316,990 rows
+[2026-11-20]     600/1439 files (2.6 files/s), 5,856,734 rows
+[2026-11-20]     700/1439 files (2.6 files/s), 7,419,533 rows
+[2026-11-20]     800/1439 files (2.4 files/s), 9,324,411 rows
+[2026-11-20]     900/1439 files (2.4 files/s), 11,614,427 rows
+[2026-11-20]     1000/1439 files (2.4 files/s), 13,476,827 rows
+[2026-11-20]     1100/1439 files (2.5 files/s), 14,745,705 rows
+[2026-11-20]     1200/1439 files (2.5 files/s), 15,681,349 rows
+[2026-11-20]     1300/1439 files (2.5 files/s), 16,464,440 rows
+[2026-11-20]     1400/1439 files (2.6 files/s), 17,100,951 rows
+[2026-11-20]     17,258,736 rows from 1439 files (0 failed), 193.4 MB
+[2026-11-20]     saved -> /tables/bronze-layer/2026-11-20/stop_visits.parquet
+[2026-11-20]     audit -> /tables/bronze-layer/_audit/2026-11-20/estimated_timetable_files.csv
+[2026-11-20] static_timetable: 1 files
+[2026-11-20]     saved -> /tables/bronze-layer/2026-11-20/gtfs_agency.parquet
+[2026-11-20]   gtfs_agency: 3 rows
+[2026-11-20]     saved -> /tables/bronze-layer/2026-11-20/gtfs_feed_info.parquet
+[2026-11-20]   gtfs_feed_info: 1 rows
+[2026-11-20]     saved -> /tables/bronze-layer/2026-11-20/gtfs_calendar_dates.parquet
+[2026-11-20]   gtfs_calendar_dates: 2,183 rows
+[2026-11-20]     saved -> /tables/bronze-layer/2026-11-20/gtfs_calendar.parquet
+[2026-11-20]   gtfs_calendar: 195 rows
+[2026-11-20]     saved -> /tables/bronze-layer/2026-11-20/gtfs_routes.parquet
+[2026-11-20]   gtfs_routes: 318 rows
+[2026-11-20]     saved -> /tables/bronze-layer/2026-11-20/gtfs_transfers.parquet
+[2026-11-20]   gtfs_transfers: 3,026 rows
+[2026-11-20]     saved -> /tables/bronze-layer/2026-11-20/gtfs_stops.parquet
+[2026-11-20]   gtfs_stops: 7,679 rows
+[2026-11-20]     saved -> /tables/bronze-layer/2026-11-20/gtfs_trips.parquet
+[2026-11-20]   gtfs_trips: 12,145 rows
+[2026-11-20]     saved -> /tables/bronze-layer/2026-11-20/gtfs_stop_times.parquet
+[2026-11-20]   gtfs_stop_times: 342,845 rows
+[2026-11-20]     saved -> /tables/bronze-layer/2026-11-20/gtfs_shapes.parquet
+[2026-11-20]   gtfs_shapes: 598,371 rows
+[2026-11-20]     966,766 rows from 10 files (0 failed), zip 11.2 MB
+[2026-11-20]     audit -> /tables/bronze-layer/_audit/2026-11-20/static_timetable_files.csv
+[2026-11-20] Done in 1422s. Failed files/tables: 0
+=== 2026-11-20 finished: exit=0, failed files=0, log=/tables/bronze-layer/_audit/range-runs/2026-11-20.log
+[2026-11-21] Building bronze tables for 2026-11-21  (buspulse-raw -> /tables/bronze-layer/2026-11-21)
+[2026-11-21] vehicle_positions: 2880 files (4 processes x 3 download threads)
+[2026-11-21]     100/2880 files (2.2 files/s), 4,583 rows
+[2026-11-21]     200/2880 files (3.1 files/s), 8,537 rows
+[2026-11-21]     300/2880 files (1.6 files/s), 11,969 rows
+[2026-11-21]     400/2880 files (2.2 files/s), 14,305 rows
+[2026-11-21]     500/2880 files (2.4 files/s), 15,825 rows
+[2026-11-21]     600/2880 files (2.2 files/s), 17,494 rows
+[2026-11-21]     700/2880 files (2.5 files/s), 20,653 rows
+[2026-11-21]     800/2880 files (2.6 files/s), 26,430 rows
+[2026-11-21]     900/2880 files (2.6 files/s), 34,097 rows
+[2026-11-21]     1000/2880 files (2.7 files/s), 43,653 rows
+[2026-11-21]     1100/2880 files (2.9 files/s), 54,704 rows
+[2026-11-21]     1200/2880 files (2.9 files/s), 67,647 rows
+[2026-11-21]     1300/2880 files (3.0 files/s), 83,070 rows
+[2026-11-21]     1400/2880 files (3.0 files/s), 99,078 rows
+[2026-11-21]     1500/2880 files (2.9 files/s), 114,820 rows
+[2026-11-21]     1600/2880 files (3.1 files/s), 129,765 rows
+[2026-11-21]     1700/2880 files (3.2 files/s), 146,241 rows
+[2026-11-21]     1800/2880 files (3.2 files/s), 162,993 rows
+[2026-11-21]     1900/2880 files (3.2 files/s), 179,075 rows
+[2026-11-21]     2000/2880 files (3.3 files/s), 194,661 rows
+[2026-11-21]     2100/2880 files (3.3 files/s), 210,146 rows
+[2026-11-21]     2200/2880 files (3.3 files/s), 224,783 rows
+[2026-11-21]     2300/2880 files (3.4 files/s), 237,903 rows
+[2026-11-21]     2400/2880 files (3.4 files/s), 249,725 rows
+[2026-11-21]     2500/2880 files (3.5 files/s), 261,382 rows
+[2026-11-21]     2600/2880 files (3.5 files/s), 272,277 rows
+[2026-11-21]     2700/2880 files (3.5 files/s), 283,087 rows
+[2026-11-21]     2800/2880 files (3.5 files/s), 294,585 rows
+[2026-11-21]     300,739 rows from 2880 files (0 failed), 5.7 MB
+[2026-11-21]     saved -> /tables/bronze-layer/2026-11-21/vehicle_positions.parquet
+[2026-11-21]     audit -> /tables/bronze-layer/_audit/2026-11-21/vehicle_positions_files.csv
+[2026-11-21] service_alerts: 40 files (4 processes x 3 download threads)
+[2026-11-21]     575 rows from 40 files (0 failed), 0.0 MB
+[2026-11-21]     saved -> /tables/bronze-layer/2026-11-21/service_alerts.parquet
+[2026-11-21]     audit -> /tables/bronze-layer/_audit/2026-11-21/service_alerts_files.csv
+[2026-11-21] estimated_timetable: 1440 files (4 processes x 3 download threads)
+[2026-11-21]     100/1440 files (3.0 files/s), 332,425 rows
+[2026-11-21]     200/1440 files (2.8 files/s), 554,494 rows
+[2026-11-21]     300/1440 files (3.3 files/s), 674,143 rows
+[2026-11-21]     400/1440 files (3.3 files/s), 978,395 rows
+[2026-11-21]     500/1440 files (2.7 files/s), 1,595,335 rows
+[2026-11-21]     600/1440 files (3.2 files/s), 2,461,180 rows
+[2026-11-21]     700/1440 files (3.3 files/s), 3,567,179 rows
+[2026-11-21]     800/1440 files (3.3 files/s), 4,700,299 rows
+[2026-11-21]     900/1440 files (2.9 files/s), 5,832,139 rows
+[2026-11-21]     1000/1440 files (3.1 files/s), 6,893,100 rows
+[2026-11-21]     1100/1440 files (2.9 files/s), 7,849,183 rows
+[2026-11-21]     1200/1440 files (3.1 files/s), 8,628,706 rows
+[2026-11-21]     1300/1440 files (3.0 files/s), 9,355,725 rows
+[2026-11-21]     1400/1440 files (3.2 files/s), 10,003,127 rows
+[2026-11-21]     10,189,154 rows from 1440 files (0 failed), 105.3 MB
+[2026-11-21]     saved -> /tables/bronze-layer/2026-11-21/stop_visits.parquet
+[2026-11-21]     audit -> /tables/bronze-layer/_audit/2026-11-21/estimated_timetable_files.csv
+[2026-11-21] static_timetable: 1 files
+[2026-11-21]     saved -> /tables/bronze-layer/2026-11-21/gtfs_feed_info.parquet
+[2026-11-21]   gtfs_feed_info: 1 rows
+[2026-11-21]     saved -> /tables/bronze-layer/2026-11-21/gtfs_agency.parquet
+[2026-11-21]   gtfs_agency: 3 rows
+[2026-11-21]     saved -> /tables/bronze-layer/2026-11-21/gtfs_calendar_dates.parquet
+[2026-11-21]   gtfs_calendar_dates: 2,183 rows
+[2026-11-21]     saved -> /tables/bronze-layer/2026-11-21/gtfs_calendar.parquet
+[2026-11-21]   gtfs_calendar: 195 rows
+[2026-11-21]     saved -> /tables/bronze-layer/2026-11-21/gtfs_routes.parquet
+[2026-11-21]   gtfs_routes: 318 rows
+[2026-11-21]     saved -> /tables/bronze-layer/2026-11-21/gtfs_transfers.parquet
+[2026-11-21]   gtfs_transfers: 3,026 rows
+[2026-11-21]     saved -> /tables/bronze-layer/2026-11-21/gtfs_stops.parquet
+[2026-11-21]   gtfs_stops: 7,679 rows
+[2026-11-21]     saved -> /tables/bronze-layer/2026-11-21/gtfs_trips.parquet
+[2026-11-21]   gtfs_trips: 12,145 rows
+[2026-11-21]     saved -> /tables/bronze-layer/2026-11-21/gtfs_stop_times.parquet
+[2026-11-21]   gtfs_stop_times: 342,845 rows
+[2026-11-21]     saved -> /tables/bronze-layer/2026-11-21/gtfs_shapes.parquet
+[2026-11-21]   gtfs_shapes: 598,371 rows
+[2026-11-21]     966,766 rows from 10 files (0 failed), zip 11.2 MB
+[2026-11-21]     audit -> /tables/bronze-layer/_audit/2026-11-21/static_timetable_files.csv
+[2026-11-21] Done in 1356s. Failed files/tables: 0
+=== 2026-11-21 finished: exit=0, failed files=0, log=/tables/bronze-layer/_audit/range-runs/2026-11-21.log
+[2026-11-22] Building bronze tables for 2026-11-22  (buspulse-raw -> /tables/bronze-layer/2026-11-22)
+[2026-11-22] vehicle_positions: 2879 files (4 processes x 3 download threads)
+[2026-11-22]     100/2879 files (4.3 files/s), 5,147 rows
+[2026-11-22]     200/2879 files (3.0 files/s), 9,306 rows
+[2026-11-22]     300/2879 files (3.5 files/s), 13,278 rows
+[2026-11-22]     400/2879 files (3.2 files/s), 16,139 rows
+[2026-11-22]     500/2879 files (3.5 files/s), 17,729 rows
+[2026-11-22]     600/2879 files (3.7 files/s), 18,866 rows
+[2026-11-22]     700/2879 files (3.6 files/s), 20,239 rows
+[2026-11-22]     800/2879 files (3.5 files/s), 22,009 rows
+[2026-11-22]     900/2879 files (3.7 files/s), 24,988 rows
+[2026-11-22]     1000/2879 files (3.8 files/s), 29,187 rows
+[2026-11-22]     1100/2879 files (3.6 files/s), 35,401 rows
+[2026-11-22]     1200/2879 files (3.8 files/s), 43,659 rows
+[2026-11-22]     1300/2879 files (3.9 files/s), 52,917 rows
+[2026-11-22]     1400/2879 files (3.7 files/s), 62,418 rows
+[2026-11-22]     1500/2879 files (3.9 files/s), 72,181 rows
+[2026-11-22]     1600/2879 files (3.9 files/s), 82,409 rows
+[2026-11-22]     1700/2879 files (3.8 files/s), 92,828 rows
+[2026-11-22]     1800/2879 files (3.6 files/s), 103,307 rows
+[2026-11-22]     1900/2879 files (3.8 files/s), 114,010 rows
+[2026-11-22]     2000/2879 files (3.8 files/s), 124,803 rows
+[2026-11-22]     2100/2879 files (3.9 files/s), 135,562 rows
+[2026-11-22]     2200/2879 files (3.9 files/s), 145,822 rows
+[2026-11-22]     2300/2879 files (3.8 files/s), 156,253 rows
+[2026-11-22]     2400/2879 files (3.9 files/s), 166,576 rows
+[2026-11-22]     2500/2879 files (4.0 files/s), 176,523 rows
+[2026-11-22]     2600/2879 files (4.0 files/s), 186,015 rows
+[2026-11-22]     2700/2879 files (4.0 files/s), 194,749 rows
+[2026-11-22]     2800/2879 files (4.0 files/s), 203,441 rows
+[2026-11-22]     207,186 rows from 2879 files (0 failed), 3.9 MB
+[2026-11-22]     saved -> /tables/bronze-layer/2026-11-22/vehicle_positions.parquet
+[2026-11-22]     audit -> /tables/bronze-layer/_audit/2026-11-22/vehicle_positions_files.csv
+[2026-11-22] service_alerts: 14 files (4 processes x 3 download threads)
+[2026-11-22]     133 rows from 14 files (0 failed), 0.0 MB
+[2026-11-22]     saved -> /tables/bronze-layer/2026-11-22/service_alerts.parquet
+[2026-11-22]     audit -> /tables/bronze-layer/_audit/2026-11-22/service_alerts_files.csv
+[2026-11-22] estimated_timetable: 1439 files (4 processes x 3 download threads)
+[2026-11-22]     100/1439 files (3.2 files/s), 364,179 rows
+[2026-11-22]     200/1439 files (2.8 files/s), 621,520 rows
+[2026-11-22]     300/1439 files (3.4 files/s), 723,145 rows
+[2026-11-22]     400/1439 files (3.4 files/s), 857,363 rows
+[2026-11-22]     500/1439 files (3.6 files/s), 1,091,964 rows
+[2026-11-22]     600/1439 files (3.8 files/s), 1,563,669 rows
+[2026-11-22]     700/1439 files (3.6 files/s), 2,159,859 rows
+[2026-11-22]     800/1439 files (3.4 files/s), 2,770,658 rows
+[2026-11-22]     900/1439 files (3.5 files/s), 3,398,532 rows
+[2026-11-22]     1000/1439 files (3.5 files/s), 4,048,159 rows
+[2026-11-22]     1100/1439 files (3.5 files/s), 4,678,531 rows
+[2026-11-22]     1200/1439 files (3.5 files/s), 5,296,569 rows
+[2026-11-22]     1300/1439 files (3.4 files/s), 5,895,867 rows
+[2026-11-22]     1400/1439 files (3.3 files/s), 6,351,877 rows
+[2026-11-22]     6,440,790 rows from 1439 files (0 failed), 62.1 MB
+[2026-11-22]     saved -> /tables/bronze-layer/2026-11-22/stop_visits.parquet
+[2026-11-22]     audit -> /tables/bronze-layer/_audit/2026-11-22/estimated_timetable_files.csv
+[2026-11-22] static_timetable: 1 files
+[2026-11-22]     saved -> /tables/bronze-layer/2026-11-22/gtfs_agency.parquet
+[2026-11-22]   gtfs_agency: 3 rows
+[2026-11-22]     saved -> /tables/bronze-layer/2026-11-22/gtfs_feed_info.parquet
+[2026-11-22]   gtfs_feed_info: 1 rows
+[2026-11-22]     saved -> /tables/bronze-layer/2026-11-22/gtfs_calendar_dates.parquet
+[2026-11-22]     saved -> /tables/bronze-layer/2026-11-22/gtfs_calendar.parquet  gtfs_calendar_dates: 2,183 rows
+[2026-11-22] 
+[2026-11-22]   gtfs_calendar: 195 rows
+[2026-11-22]     saved -> /tables/bronze-layer/2026-11-22/gtfs_routes.parquet
+[2026-11-22]   gtfs_routes: 318 rows
+[2026-11-22]     saved -> /tables/bronze-layer/2026-11-22/gtfs_transfers.parquet
+[2026-11-22]   gtfs_transfers: 3,026 rows
+[2026-11-22]     saved -> /tables/bronze-layer/2026-11-22/gtfs_stops.parquet
+[2026-11-22]   gtfs_stops: 7,679 rows
+[2026-11-22]     saved -> /tables/bronze-layer/2026-11-22/gtfs_trips.parquet
+[2026-11-22]   gtfs_trips: 12,145 rows
+[2026-11-22]     saved -> /tables/bronze-layer/2026-11-22/gtfs_stop_times.parquet
+[2026-11-22]   gtfs_stop_times: 342,845 rows
+[2026-11-22]     saved -> /tables/bronze-layer/2026-11-22/gtfs_shapes.parquet
+[2026-11-22]   gtfs_shapes: 598,371 rows
+[2026-11-22]     966,766 rows from 10 files (0 failed), zip 11.2 MB
+[2026-11-22]     audit -> /tables/bronze-layer/_audit/2026-11-22/static_timetable_files.csv
+[2026-11-22] Done in 1282s. Failed files/tables: 0
+=== 2026-11-22 finished: exit=0, failed files=0, log=/tables/bronze-layer/_audit/range-runs/2026-11-22.log
+Audit summary: /tables/bronze-layer/_audit/range-runs/summary.csv
+Failed-file details: /tables/bronze-layer/_audit/range-runs/failed_files.csv
+All dates completed without reported file failures.
+--- silver ---
+/usr/local/lib/python3.11/site-packages/pyspark/bin/load-spark-env.sh: line 68: ps: command not found
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/11/23 18:49:53 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/11/23 18:49:53 WARN SparkConf: Note that spark.local.dir will be overridden by the value set by the cluster manager (via SPARK_LOCAL_DIRS in mesos/standalone/kubernetes and LOCAL_DIRS in YARN).
+=== local silver tables: 2026-11-14 .. available dates
+=== clean 2026-11-14
+gtfs for 2026-11-14: using snapshot 2026-11-14
+[Stage 0:>                                                          (0 + 1) / 1]                                                                                [Stage 6:>                                                          (0 + 1) / 1]                                                                                [Stage 9:>                                                          (0 + 8) / 8][Stage 9:=======>                                                   (1 + 7) / 8][Stage 9:======================>                                    (3 + 5) / 8][Stage 9:=============================>                             (4 + 4) / 8][Stage 9:===================================================>       (7 + 1) / 8]                                                                                  keep chosen service dates                              15,399,827 ->    9,285,383   removed    6,114,444
+  drop rows with null key / stop_ref                      9,285,383 ->    9,285,383   removed            0
+26/11/23 18:50:07 WARN SparkStringUtils: Truncated the string representation of a plan since it was too large. This behavior can be adjusted by setting 'spark.sql.debug.maxToStringFields'.
+[Stage 12:==============>                                           (2 + 6) / 8][Stage 12:=====================>                                    (3 + 5) / 8][Stage 12:=============================>                            (4 + 4) / 8][Stage 12:====================================>                     (5 + 3) / 8][Stage 12:===========================================>              (6 + 2) / 8][Stage 12:==================================================>       (7 + 1) / 8][Stage 14:=================>                                      (20 + 8) / 64][Stage 14:============================>                           (33 + 8) / 64][Stage 14:===========================================>            (50 + 8) / 64]                                                                                  de-duplicate snapshots (keep latest per visit)          9,285,383 ->       86,215   removed    9,199,168
+[Stage 21:==============>                                           (2 + 6) / 8][Stage 21:=====================>                                    (3 + 5) / 8][Stage 21:=============================>                            (4 + 4) / 8][Stage 21:====================================>                     (5 + 3) / 8][Stage 21:===========================================>              (6 + 2) / 8]                                                                                  exclude ferry lines (vehicle_mode or route_type)           86,215 ->       86,044   removed          171
+  keep bus route types only (3, 700-799)                     86,044 ->       86,044   removed            0
+  keep stops that exist in GTFS                              86,044 ->       86,044   removed            0
+[Stage 85:======>                                                  (7 + 8) / 64][Stage 85:======>                                                  (7 + 9) / 64][Stage 85:==========>                                             (12 + 8) / 64][Stage 85:================>                                       (19 + 8) / 64][Stage 85:============================>                           (32 + 8) / 64][Stage 85:======================================>                 (44 + 8) / 64][Stage 85:=================================================>      (57 + 7) / 64][Stage 88:======>         (25 + 8) / 64][Stage 89:>                 (0 + 0) / 1][Stage 88:==========>     (40 + 8) / 64][Stage 89:>                 (0 + 0) / 1][Stage 88:=============>  (53 + 9) / 64][Stage 89:>                 (0 + 0) / 1]                                                                                [Stage 94:============================================>           (51 + 8) / 64][Stage 95:>                                                         (0 + 1) / 1][Stage 100:=====>                                                  (6 + 9) / 64][Stage 100:===>           (16 + 8) / 64][Stage 101:>               (0 + 0) / 64][Stage 100:=====>         (24 + 8) / 64][Stage 101:>               (0 + 0) / 64][Stage 100:=========>     (39 + 8) / 64][Stage 101:>               (0 + 0) / 64][Stage 100:===========>   (49 + 8) / 64][Stage 101:>               (0 + 0) / 64][Stage 100:==============>(62 + 2) / 64][Stage 101:===>           (16 + 8) / 64][Stage 112:==========================>                            (31 + 8) / 64][Stage 112:=======================================>               (46 + 8) / 64][Stage 112:======================================================>(63 + 1) / 64]                                                                                [Stage 123:>                                                        (0 + 2) / 2]                                                                                  local copy: /tables/silver-layer/2026-11-14/clean_stop_visits.parquet (85,747 rows)
+[Stage 129:>                                                        (0 + 1) / 1]                                                                                  local copy: /tables/silver-layer/2026-11-14/stop_headways.parquet (81,512 rows)
+[Stage 134:>                                                        (0 + 1) / 1]                                                                                  local copy: /tables/silver-layer/2026-11-14/trip_segments.parquet (83,180 rows)
+[Stage 135:>  (0 + 8) / 8][Stage 136:>  (0 + 0) / 1][Stage 137:>  (0 + 0) / 1]                                                                                [Stage 136:>                                                        (0 + 1) / 1][Stage 141:>                                                        (0 + 8) / 8]                                                                                [Stage 142:>                                                        (0 + 1) / 1][Stage 142:>                (0 + 1) / 1][Stage 146:==>             (9 + 7) / 64][Stage 142:>                (0 + 1) / 1][Stage 146:==============>(61 + 3) / 64]                                                                                [Stage 142:>                                                        (0 + 1) / 1][Stage 149:>                                                        (0 + 1) / 1]                                                                                  local copy: /tables/silver-layer/2026-11-14/stop_event_status.parquet (86,756 rows)
+  local copy: /tables/silver-layer/2026-11-14/expected_per_stop.parquet (2,248 rows)
+[Stage 156:>                                                        (0 + 1) / 1]                                                                                  local copy: /tables/silver-layer/2026-11-14/removal_log.parquet (6 rows)
+  clean_stop_visits: 85,747 observed bus visits
+  stop_event_status: 86,756 scheduled bus calls {'observed': 85747, 'unconfirmed': 78, 'trip_not_in_feed': 712, 'cancelled': 219}
+  stop_headways: 81,512 headways, bunched 0.5%, large gaps 0.1%
+  trip_segments: 83,180 segments (83,020 valid), median speed 24.52 km/h
+=== stop analysis 2026-11-14
+  observed calls: 85,747
+[Stage 191:==>              (1 + 5) / 6][Stage 208:========>        (1 + 1) / 2][Stage 191:===================>                                     (2 + 4) / 6][Stage 191:============================>                            (3 + 3) / 6][Stage 191:===============================================>         (5 + 1) / 6][Stage 213:>                                                        (0 + 5) / 5][Stage 219:=>                                                      (2 + 8) / 64][Stage 219:===>                                                    (4 + 8) / 64][Stage 219:====>                                                   (5 + 8) / 64][Stage 219:======>                                                 (7 + 8) / 64][Stage 219:=======>                                                (8 + 8) / 64][Stage 219:========>                                              (10 + 8) / 64][Stage 219:=========>                                             (11 + 8) / 64][Stage 219:===========>                                           (13 + 8) / 64][Stage 219:============>                                          (15 + 8) / 64][Stage 219:==============>                                        (17 + 8) / 64][Stage 219:===============>                                       (18 + 8) / 64][Stage 219:=================>                                     (20 + 8) / 64][Stage 219:==================>                                    (21 + 8) / 64][Stage 219:===================>                                   (23 + 8) / 64][Stage 219:=====================>                                 (25 + 8) / 64][Stage 219:=======================>                               (27 + 8) / 64][Stage 219:========================>                              (29 + 8) / 64][Stage 219:=========================>                             (30 + 8) / 64][Stage 219:==========================>                            (31 + 8) / 64][Stage 219:===========================>                           (32 + 8) / 64][Stage 219:=============================>                         (34 + 8) / 64][Stage 219:==============================>                        (36 + 9) / 64][Stage 219:==========================================>            (49 + 8) / 64][Stage 219:====================================================>  (61 + 3) / 64][Stage 219:=====================================================> (62 + 2) / 64][Stage 219:======================================================>(63 + 1) / 64]                                                                                [Stage 244:>                                                        (0 + 2) / 2][Stage 244:============================>                            (1 + 1) / 2]                                                                                  local copy: /tables/silver-layer/2026-11-14/stop_gps_status.parquet (85,747 rows)
+  local copy: /tables/silver-layer/2026-11-14/trip_vehicle.parquet (2,560 rows)
+  local copy: /tables/silver-layer/2026-11-14/time_lost_null.parquet (47,289 rows)
+  local copy: /tables/silver-layer/2026-11-14/per_stop_evidence.parquet (2,195 rows)
+  trips with a matched vehicle: 2,560 of 2,567
+    stopped_confirmed     6,440  7.5%
+    likely_stopped       32,774  38.2%
+    likely_passed         3,929  4.6%
+    near_unclear          3,645  4.3%
+    no_ping_at_stop      36,683  42.8%
+    no_gps                1,979  2.3%
+    no_vehicle              297  0.3%
+  median GPS-minus-ET offset: enter -8.042365312576294, leave -0.8523144721984863 s (the one closer to 0 tells whether ET records arrival or departure)
+  time lost around stops: median 9.164291366441756 s | stop-free intervals: 47,289, median 1.5 s
+--- silver 2026-11-14: done
+=== clean 2026-11-15
+gtfs for 2026-11-15: using snapshot 2026-11-15
+[Stage 289:>                                                        (0 + 8) / 8][Stage 289:==============>                                          (2 + 6) / 8][Stage 289:=====================>                                   (3 + 5) / 8][Stage 289:===================================>                     (5 + 3) / 8][Stage 289:==========================================>              (6 + 2) / 8][Stage 289:=================================================>       (7 + 1) / 8]                                                                                  keep chosen service dates                              22,334,907 ->    5,696,859   removed   16,638,048
+  drop rows with null key / stop_ref                      5,696,859 ->    5,696,859   removed            0
+[Stage 292:==========================================>              (6 + 2) / 8][Stage 292:=================================================>       (7 + 1) / 8]                                                                                  de-duplicate snapshots (keep latest per visit)          5,696,859 ->       54,466   removed    5,642,393
+  exclude ferry lines (vehicle_mode or route_type)           54,466 ->       54,290   removed          176
+  keep bus route types only (3, 700-799)                     54,290 ->       54,290   removed            0
+  keep stops that exist in GTFS                              54,290 ->       54,290   removed            0
+[Stage 365:====================================>                  (43 + 8) / 64][Stage 365:====================================================>  (61 + 3) / 64][Stage 368:===========>   (47 + 9) / 64][Stage 369:>                (0 + 0) / 1]                                                                                [Stage 375:>                                                        (0 + 1) / 1][Stage 380:=======>       (30 + 8) / 64][Stage 381:>               (0 + 0) / 64][Stage 380:===========>   (49 + 8) / 64][Stage 381:>               (0 + 0) / 64][Stage 381:=========================>                             (30 + 9) / 64][Stage 386:===============================>                       (37 + 8) / 64][Stage 386:================================================>      (57 + 7) / 64][Stage 392:=============================================>         (53 + 8) / 64]                                                                                [Stage 403:>                                                        (0 + 2) / 2]                                                                                  local copy: /tables/silver-layer/2026-11-15/clean_stop_visits.parquet (53,998 rows)
+  local copy: /tables/silver-layer/2026-11-15/stop_headways.parquet (49,999 rows)
+[Stage 414:>                                                        (0 + 1) / 1]                                                                                  local copy: /tables/silver-layer/2026-11-15/trip_segments.parquet (52,332 rows)
+[Stage 421:>                                                        (0 + 8) / 8][Stage 421:=================================================>       (7 + 1) / 8]                                                                                  local copy: /tables/silver-layer/2026-11-15/stop_event_status.parquet (55,095 rows)
+  local copy: /tables/silver-layer/2026-11-15/expected_per_stop.parquet (2,191 rows)
+[Stage 438:>                                                        (0 + 1) / 1]                                                                                  local copy: /tables/silver-layer/2026-11-15/removal_log.parquet (6 rows)
+  clean_stop_visits: 53,998 observed bus visits
+  stop_event_status: 55,095 scheduled bus calls {'observed': 53998, 'unconfirmed': 66, 'trip_not_in_feed': 805, 'cancelled': 226}
+  stop_headways: 49,999 headways, bunched 0.1%, large gaps 0.0%
+  trip_segments: 52,332 segments (52,111 valid), median speed 25.56 km/h
+=== stop analysis 2026-11-15
+  observed calls: 53,998
+[Stage 473:==>              (1 + 5) / 6][Stage 491:========>        (1 + 1) / 2][Stage 473:=====>           (2 + 4) / 6][Stage 491:========>        (1 + 1) / 2][Stage 473:===================>                                     (2 + 4) / 6][Stage 473:============================>                            (3 + 3) / 6][Stage 473:===============================================>         (5 + 1) / 6][Stage 496:>                                                        (0 + 3) / 3][Stage 496:======================================>                  (2 + 1) / 3][Stage 502:===>                                                    (4 + 8) / 64][Stage 502:====>                                                   (5 + 8) / 64][Stage 502:======>                                                 (7 + 8) / 64][Stage 502:=======>                                                (8 + 8) / 64][Stage 502:========>                                              (10 + 8) / 64][Stage 502:============>                                          (14 + 8) / 64][Stage 502:============>                                          (15 + 8) / 64][Stage 502:===============>                                       (18 + 8) / 64][Stage 502:==================>                                    (21 + 8) / 64][Stage 502:====================>                                  (24 + 8) / 64][Stage 502:=====================>                                 (25 + 8) / 64][Stage 502:======================>                                (26 + 8) / 64][Stage 502:========================>                              (29 + 8) / 64][Stage 502:=========================>                             (30 + 8) / 64][Stage 502:===========================>                           (32 + 8) / 64][Stage 502:============================>                          (33 + 8) / 64][Stage 502:===================================================>   (60 + 4) / 64][Stage 502:=====================================================> (62 + 2) / 64]                                                                                [Stage 527:>                                                        (0 + 2) / 2]                                                                                  local copy: /tables/silver-layer/2026-11-15/stop_gps_status.parquet (53,998 rows)
+  local copy: /tables/silver-layer/2026-11-15/trip_vehicle.parquet (1,659 rows)
+  local copy: /tables/silver-layer/2026-11-15/time_lost_null.parquet (29,205 rows)
+  local copy: /tables/silver-layer/2026-11-15/per_stop_evidence.parquet (2,160 rows)
+  trips with a matched vehicle: 1,659 of 1,666
+    stopped_confirmed     3,687  6.8%
+    likely_stopped       18,050  33.4%
+    likely_passed         2,691  5.0%
+    near_unclear          2,313  4.3%
+    no_ping_at_stop      25,792  47.8%
+    no_gps                1,275  2.4%
+    no_vehicle              190  0.4%
+  median GPS-minus-ET offset: enter -6.715801954269409, leave -0.5746669769287109 s (the one closer to 0 tells whether ET records arrival or departure)
+  time lost around stops: median 6.700315017707254 s | stop-free intervals: 29,205, median 1.5 s
+--- silver 2026-11-15: done
+=== clean 2026-11-16
+gtfs for 2026-11-16: using snapshot 2026-11-16
+[Stage 572:>                                                        (0 + 8) / 8][Stage 572:============================>                            (4 + 4) / 8][Stage 572:===================================>                     (5 + 3) / 8][Stage 572:==========================================>              (6 + 2) / 8][Stage 572:=================================================>       (7 + 1) / 8]                                                                                  keep chosen service dates                              33,037,743 ->   16,322,816   removed   16,714,927
+  drop rows with null key / stop_ref                     16,322,816 ->   16,322,816   removed            0
+[Stage 575:=====================>                                   (3 + 5) / 8][Stage 575:============================>                            (4 + 4) / 8]--- silver 2026-11-16: FAILED: An error occurred while calling o4594.count
+=== clean 2026-11-17
+gtfs for 2026-11-17: using snapshot 2026-11-17
+--- silver 2026-11-17: FAILED: [Errno 111] Connection refused
+=== clean 2026-11-18
+gtfs for 2026-11-18: using snapshot 2026-11-18
+--- silver 2026-11-18: FAILED: [Errno 111] Connection refused
+=== clean 2026-11-19
+gtfs for 2026-11-19: using snapshot 2026-11-19
+--- silver 2026-11-19: FAILED: [Errno 111] Connection refused
+=== clean 2026-11-20
+gtfs for 2026-11-20: using snapshot 2026-11-20
+--- silver 2026-11-20: FAILED: [Errno 111] Connection refused
+=== clean 2026-11-21
+gtfs for 2026-11-21: using snapshot 2026-11-21
+--- silver 2026-11-21: FAILED: [Errno 111] Connection refused
+--- silver 2026-11-22: waiting for bronze-layer/2026-11-23/stop_visits.parquet
+[Stage 575:============================>                            (4 + 4) / 8][Stage 575:============================>                            (4 + 4) / 8]----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 42764)
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.11/socketserver.py", line 317, in _handle_request_noblock
+    self.process_request(request, client_address)
+  File "/usr/local/lib/python3.11/socketserver.py", line 348, in process_request
+    self.finish_request(request, client_address)
+  File "/usr/local/lib/python3.11/socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/usr/local/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/usr/local/lib/python3.11/site-packages/pyspark/accumulators.py", line 295, in handle
+    poll(accum_updates)
+  File "/usr/local/lib/python3.11/site-packages/pyspark/accumulators.py", line 267, in poll
+    if self.rfile in r and func():
+                           ^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/pyspark/accumulators.py", line 271, in accum_updates
+    num_updates = read_int(self.rfile)
+                  ^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/pyspark/serializers.py", line 596, in read_int
+    raise EOFError
+EOFError
+----------------------------------------
+ERROR:root:Exception while sending command.
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.11/site-packages/py4j/clientserver.py", line 516, in send_command
+    raise Py4JNetworkError("Answer from Java side is empty")
+py4j.protocol.Py4JNetworkError: Answer from Java side is empty
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.11/site-packages/py4j/java_gateway.py", line 1038, in send_command
+    response = connection.send_command(command)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/py4j/clientserver.py", line 539, in send_command
+    raise Py4JNetworkError(
+py4j.protocol.Py4JNetworkError: Error while sending or receiving
+Traceback (most recent call last):
+  File "/app/spark_jobs/run_silver_tables.py", line 133, in main
+    silver.run(spark, day)
+  File "/app/spark_jobs/silver.py", line 436, in run
+    visits = clean_visits(spark, day, raw, et, routes, stops, log).persist()
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/spark_jobs/silver.py", line 252, in clean_visits
+    n_visits = v.count()
+               ^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/pyspark/sql/dataframe.py", line 1240, in count
+    return int(self._jdf.count())
+               ^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/py4j/java_gateway.py", line 1322, in __call__
+    return_value = get_return_value(
+                   ^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/pyspark/errors/exceptions/captured.py", line 179, in deco
+    return f(*a, **kw)
+           ^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/py4j/protocol.py", line 334, in get_return_value
+    raise Py4JError(
+py4j.protocol.Py4JError: An error occurred while calling o4594.count
+ERROR:root:Exception while sending command.
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.11/site-packages/py4j/clientserver.py", line 516, in send_command
+    raise Py4JNetworkError("Answer from Java side is empty")
+py4j.protocol.Py4JNetworkError: Answer from Java side is empty
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.11/site-packages/py4j/java_gateway.py", line 1038, in send_command
+    response = connection.send_command(command)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/py4j/clientserver.py", line 539, in send_command
+    raise Py4JNetworkError(
+py4j.protocol.Py4JNetworkError: Error while sending or receiving
+Traceback (most recent call last):
+  File "/app/spark_jobs/run_silver_tables.py", line 133, in main
+    silver.run(spark, day)
+  File "/app/spark_jobs/silver.py", line 434, in run
+    routes, stops, trips, st, calendar, calendar_dates = read_gtfs(spark, day)
+                                                         ^^^^^^^^^^^^^^^^^^^^^
+  File "/app/spark_jobs/silver.py", line 120, in read_gtfs
+    *[x for k, v in ROUTE_TYPE_NAMES.items() for x in (F.lit(k), F.lit(v))])
+     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/spark_jobs/silver.py", line 120, in <listcomp>
+    *[x for k, v in ROUTE_TYPE_NAMES.items() for x in (F.lit(k), F.lit(v))])
+                                                       ^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/pyspark/sql/utils.py", line 174, in wrapped
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/pyspark/sql/functions.py", line 193, in lit
+    return _invoke_function("lit", col)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/pyspark/sql/functions.py", line 96, in _invoke_function
+    jf = _get_jvm_function(name, SparkContext._active_spark_context)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/pyspark/sql/functions.py", line 87, in _get_jvm_function
+    return getattr(sc._jvm.functions, name)
+                   ^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/py4j/java_gateway.py", line 1712, in __getattr__
+    answer = self._gateway_client.send_command(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/py4j/java_gateway.py", line 1036, in send_command
+    connection = self._get_connection()
+                 ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/py4j/clientserver.py", line 284, in _get_connection
+    connection = self._create_new_connection()
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/py4j/clientserver.py", line 291, in _create_new_connection
+    connection.connect_to_java_server()
+  File "/usr/local/lib/python3.11/site-packages/py4j/clientserver.py", line 438, in connect_to_java_server
+    self.socket.connect((self.java_address, self.java_port))
+ConnectionRefusedError: [Errno 111] Connection refused
+Traceback (most recent call last):
+  File "/app/spark_jobs/run_silver_tables.py", line 133, in main
+    silver.run(spark, day)
+  File "/app/spark_jobs/silver.py", line 434, in run
+    routes, stops, trips, st, calendar, calendar_dates = read_gtfs(spark, day)
+                                                         ^^^^^^^^^^^^^^^^^^^^^
+  File "/app/spark_jobs/silver.py", line 120, in read_gtfs
+    *[x for k, v in ROUTE_TYPE_NAMES.items() for x in (F.lit(k), F.lit(v))])
+     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/spark_jobs/silver.py", line 120, in <listcomp>
+    *[x for k, v in ROUTE_TYPE_NAMES.items() for x in (F.lit(k), F.lit(v))])
+                                                       ^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/pyspark/sql/utils.py", line 174, in wrapped
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/pyspark/sql/functions.py", line 193, in lit
+    return _invoke_function("lit", col)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/pyspark/sql/functions.py", line 96, in _invoke_function
+    jf = _get_jvm_function(name, SparkContext._active_spark_context)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/pyspark/sql/functions.py", line 87, in _get_jvm_function
+    return getattr(sc._jvm.functions, name)
+                   ^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/py4j/java_gateway.py", line 1712, in __getattr__
+    answer = self._gateway_client.send_command(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/py4j/java_gateway.py", line 1036, in send_command
+    connection = self._get_connection()
+                 ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/py4j/clientserver.py", line 284, in _get_connection
+    connection = self._create_new_connection()
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/py4j/clientserver.py", line 291, in _create_new_connection
+    connection.connect_to_java_server()
+  File "/usr/local/lib/python3.11/site-packages/py4j/clientserver.py", line 438, in connect_to_java_server
+    self.socket.connect((self.java_address, self.java_port))
+ConnectionRefusedError: [Errno 111] Connection refused
+Traceback (most recent call last):
+  File "/app/spark_jobs/run_silver_tables.py", line 133, in main
+    silver.run(spark, day)
+  File "/app/spark_jobs/silver.py", line 434, in run
+    routes, stops, trips, st, calendar, calendar_dates = read_gtfs(spark, day)
+                                                         ^^^^^^^^^^^^^^^^^^^^^
+  File "/app/spark_jobs/silver.py", line 120, in read_gtfs
+    *[x for k, v in ROUTE_TYPE_NAMES.items() for x in (F.lit(k), F.lit(v))])
+     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/spark_jobs/silver.py", line 120, in <listcomp>
+    *[x for k, v in ROUTE_TYPE_NAMES.items() for x in (F.lit(k), F.lit(v))])
+                                                       ^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/pyspark/sql/utils.py", line 174, in wrapped
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/pyspark/sql/functions.py", line 193, in lit
+    return _invoke_function("lit", col)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/pyspark/sql/functions.py", line 96, in _invoke_function
+    jf = _get_jvm_function(name, SparkContext._active_spark_context)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/pyspark/sql/functions.py", line 87, in _get_jvm_function
+    return getattr(sc._jvm.functions, name)
+                   ^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/py4j/java_gateway.py", line 1712, in __getattr__
+    answer = self._gateway_client.send_command(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/py4j/java_gateway.py", line 1036, in send_command
+    connection = self._get_connection()
+                 ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/py4j/clientserver.py", line 284, in _get_connection
+    connection = self._create_new_connection()
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/py4j/clientserver.py", line 291, in _create_new_connection
+    connection.connect_to_java_server()
+  File "/usr/local/lib/python3.11/site-packages/py4j/clientserver.py", line 438, in connect_to_java_server
+    self.socket.connect((self.java_address, self.java_port))
+ConnectionRefusedError: [Errno 111] Connection refused
+Traceback (most recent call last):
+  File "/app/spark_jobs/run_silver_tables.py", line 133, in main
+    silver.run(spark, day)
+  File "/app/spark_jobs/silver.py", line 434, in run
+    routes, stops, trips, st, calendar, calendar_dates = read_gtfs(spark, day)
+                                                         ^^^^^^^^^^^^^^^^^^^^^
+  File "/app/spark_jobs/silver.py", line 120, in read_gtfs
+    *[x for k, v in ROUTE_TYPE_NAMES.items() for x in (F.lit(k), F.lit(v))])
+     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/spark_jobs/silver.py", line 120, in <listcomp>
+    *[x for k, v in ROUTE_TYPE_NAMES.items() for x in (F.lit(k), F.lit(v))])
+                                                       ^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/pyspark/sql/utils.py", line 174, in wrapped
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/pyspark/sql/functions.py", line 193, in lit
+    return _invoke_function("lit", col)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/pyspark/sql/functions.py", line 96, in _invoke_function
+    jf = _get_jvm_function(name, SparkContext._active_spark_context)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/pyspark/sql/functions.py", line 87, in _get_jvm_function
+    return getattr(sc._jvm.functions, name)
+                   ^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/py4j/java_gateway.py", line 1712, in __getattr__
+    answer = self._gateway_client.send_command(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/py4j/java_gateway.py", line 1036, in send_command
+    connection = self._get_connection()
+                 ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/py4j/clientserver.py", line 284, in _get_connection
+    connection = self._create_new_connection()
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/py4j/clientserver.py", line 291, in _create_new_connection
+    connection.connect_to_java_server()
+  File "/usr/local/lib/python3.11/site-packages/py4j/clientserver.py", line 438, in connect_to_java_server
+    self.socket.connect((self.java_address, self.java_port))
+ConnectionRefusedError: [Errno 111] Connection refused
+Traceback (most recent call last):
+  File "/app/spark_jobs/run_silver_tables.py", line 133, in main
+    silver.run(spark, day)
+  File "/app/spark_jobs/silver.py", line 434, in run
+    routes, stops, trips, st, calendar, calendar_dates = read_gtfs(spark, day)
+                                                         ^^^^^^^^^^^^^^^^^^^^^
+  File "/app/spark_jobs/silver.py", line 120, in read_gtfs
+    *[x for k, v in ROUTE_TYPE_NAMES.items() for x in (F.lit(k), F.lit(v))])
+     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/spark_jobs/silver.py", line 120, in <listcomp>
+    *[x for k, v in ROUTE_TYPE_NAMES.items() for x in (F.lit(k), F.lit(v))])
+                                                       ^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/pyspark/sql/utils.py", line 174, in wrapped
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/pyspark/sql/functions.py", line 193, in lit
+    return _invoke_function("lit", col)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/pyspark/sql/functions.py", line 96, in _invoke_function
+    jf = _get_jvm_function(name, SparkContext._active_spark_context)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/pyspark/sql/functions.py", line 87, in _get_jvm_function
+    return getattr(sc._jvm.functions, name)
+                   ^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/py4j/java_gateway.py", line 1712, in __getattr__
+    answer = self._gateway_client.send_command(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/py4j/java_gateway.py", line 1036, in send_command
+    connection = self._get_connection()
+                 ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/py4j/clientserver.py", line 284, in _get_connection
+    connection = self._create_new_connection()
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/py4j/clientserver.py", line 291, in _create_new_connection
+    connection.connect_to_java_server()
+  File "/usr/local/lib/python3.11/site-packages/py4j/clientserver.py", line 438, in connect_to_java_server
+    self.socket.connect((self.java_address, self.java_port))
+ConnectionRefusedError: [Errno 111] Connection refused
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/app/spark_jobs/run_silver_tables.py", line 155, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/app/spark_jobs/run_silver_tables.py", line 148, in main
+    spark.stop()
+  File "/usr/local/lib/python3.11/site-packages/pyspark/sql/session.py", line 1796, in stop
+    self._sc.stop()
+  File "/usr/local/lib/python3.11/site-packages/pyspark/context.py", line 654, in stop
+    self._jsc.stop()
+  File "/usr/local/lib/python3.11/site-packages/py4j/java_gateway.py", line 1321, in __call__
+    answer = self.gateway_client.send_command(command)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/py4j/java_gateway.py", line 1036, in send_command
+    connection = self._get_connection()
+                 ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/py4j/clientserver.py", line 284, in _get_connection
+    connection = self._create_new_connection()
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/py4j/clientserver.py", line 291, in _create_new_connection
+    connection.connect_to_java_server()
+  File "/usr/local/lib/python3.11/site-packages/py4j/clientserver.py", line 438, in connect_to_java_server
+    self.socket.connect((self.java_address, self.java_port))
+ConnectionRefusedError: [Errno 111] Connection refused
+silver reported failed days
+--- gold ---
+=== Gold input: /tables/silver-layer; complete dates: ['2026-11-14', '2026-11-15']
+  clean_stop_visits: 2 date files -> 139,745 rows
+  stop_event_status: 2 date files -> 141,851 rows
+  expected_per_stop: 2 date files -> 4,439 rows
+  stop_gps_status: 2 date files -> 139,745 rows
+  trip_vehicle: 2 date files -> 4,219 rows
+  per_stop_evidence: 2 date files -> 4,355 rows
+  time_lost_null: 2 date files -> 76,494 rows
+  stop_headways: 2 date files -> 131,511 rows
+  trip_segments: 2 date files -> 135,512 rows
+  removal_log: 2 date files -> 12 rows
+=== running DuckDB Gold build
+Silver: /work/gold/silver
+Gold  : /work/gold/gold
+Helpers ready.
+Staging clean_stop_visits...
+Staged clean_stop_visits: 139,745 rows | service dates: ['2026-11-14', '2026-11-15']
+PASS [INFO   ] | delay_s matches actual_departure - aimed_departure | agree 100.0%, sign flipped 0.6%
+PASS [INFO   ] | valid call coverage >= 50% on 2026-11-14 | 85,739/85,747 valid (100.0%)
+PASS [INFO   ] | valid call coverage >= 50% on 2026-11-15 | 53,998/53,998 valid (100.0%)
+Building dimensions, filter table & thresholds...
+  [EMIT] dim_line: 66 rows
+  [EMIT] dim_stop: 2,317 rows
+  [EMIT] dim_date: 2 rows
+  [EMIT] gold_filters: 7,744 rows
+  [EMIT] gold_thresholds: 17 rows
+Building core fact table and additive delay cube...
+  [EMIT] fact_stop_visits: 139,745 rows
+  [EMIT] gold_delay_hour: 78,855 rows
+Building unified headway and speed tables...
+  [EMIT] gold_headway_hour: 66,368 rows
+  [EMIT] gold_bunching_stops: 1,680 rows
+  [EMIT] gold_speed_hour: 77,288 rows
+  [EMIT] gold_busy_roads: 2,466 rows
+Building unified gold_trip_metrics (with completion status & delay recovery)...
+  [EMIT] gold_trip_metrics: 4,233 rows
+Building fleet, GPS evidence, stop coverage and event-status tables...
+  [EMIT] gold_fleet_activity: 2 rows
+  [EMIT] gold_stop_evidence: 47,687 rows
+  [EMIT] gold_time_lost_reference: 6 rows
+INFO [INFO   ] | expected_per_stop.stop_id matches clean_stop_visits.stop_ref | 2,317 visited stops matched
+  [EMIT] gold_stop_coverage: 4,439 rows
+  [EMIT] gold_event_status: 9,542 rows
+Building route reliability (daily & weekly), completeness, comparison & daily anomalies...
+  [EMIT] gold_route_reliability_daily: 120 rows
+  [EMIT] gold_route_reliability_weekly: 66 rows
+  [EMIT] gold_service_completeness: 120 rows
+  [EMIT] gold_route_comparison: 66 rows
+  [EMIT] gold_anomaly_daily: 0 rows
+Running reconciliation audit...
+PASS [INFO   ] | fact_stop_visits holds every call | 
+PASS [INFO   ] | gold_delay_hour holds every call | 
+PASS [INFO   ] | early + on_time + late = valid | 
+PASS [INFO   ] | histogram buckets add up to valid | 
+PASS [INFO   ] | gold_filters covers all valid calls | 
+PASS [INFO   ] | sum of delays matches row-level table | cube 18,784,892.6s | rows 18,784,892.6s
+PASS [INFO   ] | gold_trip_metrics has one row per observed trip | 
+PASS [INFO   ] | gold_trip_metrics stop counts add up to valid calls | 
+PASS [INFO   ] | gold_headway_hour holds every usable headway | 125,273
+PASS [INFO   ] | gold_bunching_stops holds every usable headway | 
+PASS [INFO   ] | bunched + large gap never exceed headways | 
+PASS [INFO   ] | gold_speed_hour holds every usable segment run | 135,069
+PASS [INFO   ] | gold_busy_roads holds every usable segment run | 
+PASS [INFO   ] | busy roads: free-flow speed >= median speed | 
+PASS [INFO   ] | weekly reliability calls match daily valid calls | 
+PASS [INFO   ] | service completeness expected visits match sv | 
+PASS [INFO   ] | route comparison ranks every valid route | 
+Publishing audit log, metadata and headline metrics...
+  [EMIT] gold_data_quality: 21 rows
+  [EMIT] gold_meta: 32 rows
+
+gold.duckdb written with 24 tables -> /work/gold/gold/gold.duckdb
+=== Gold complete: 25 files written to /tables/gold-layer
+=== Mon Nov 23 18:57:44 UTC 2026 pipeline end (exit 1) ===
